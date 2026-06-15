@@ -1,0 +1,16 @@
+{
+  "name": "classification-processor",
+  "version": "1.0.0",
+  "description": "WildWatch Classification Processor — calls AI services and writes results to DB",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "better-sqlite3": "^12.9.0",
+    "dotenv": "^17.4.2",
+    "ioredis": "^5.10.1"
+  }
+}
